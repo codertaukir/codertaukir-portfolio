@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codertaukir.dev/sitemap.xml
+Sitemap: https://codertaukir.vercel.app/sitemap.xml
